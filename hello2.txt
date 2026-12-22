@@ -2,3 +2,4 @@ this is my second file.
 I am add some content.
 
 add more content,git 
+this line from bug branch
