@@ -2,3 +2,4 @@ Hi, my name is AAYUSH JAISWAL.
 I AM LEARN ABOUT GIT 
 I am 20 year old
 I love playing chess.
+i like to add and see new feature in git
