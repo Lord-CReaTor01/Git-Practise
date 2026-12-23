@@ -3,3 +3,4 @@ I am add some content.
 
 add more content,git 
 this content of main branch  this line from bug branch
+resolve bug in hello2

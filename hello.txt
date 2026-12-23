@@ -5,3 +5,6 @@ I love playing chess.
 i like to add and see new feature in git
 
 i add content from another file
+
+
+resolve bug in hello
